@@ -1,0 +1,211 @@
+body {
+    background-image: radial-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 0);
+    background-size: 24px 24px;
+    background-color: #FAF6EE;
+}
+.dark body {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 0);
+    background-size: 24px 24px;
+    background-color: #0B0F19;
+}
+
+.checkerboard {
+    background-image: linear-gradient(45deg, #e2e8f0 25%, transparent 25%),
+                      linear-gradient(-45deg, #e2e8f0 25%, transparent 25%),
+                      linear-gradient(45deg, transparent 75%, #e2e8f0 75%),
+                      linear-gradient(-45deg, transparent 75%, #e2e8f0 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+.dark .checkerboard {
+    background-image: linear-gradient(45deg, #1e293b 25%, transparent 25%),
+                      linear-gradient(-45deg, #1e293b 25%, transparent 25%),
+                      linear-gradient(45deg, transparent 75%, #1e293b 75%),
+                      linear-gradient(-45deg, transparent 75%, #1e293b 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
+
+/* Tactile Neo-Brutalist inputs & components */
+.neo-input {
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    outline: none;
+    box-shadow: 2px 2px 0px 0px #0f172a;
+}
+.dark .neo-input {
+    box-shadow: 2px 2px 0px 0px rgba(255, 255, 255, 0.15);
+}
+.neo-input:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px 0px #0f172a;
+}
+.dark .neo-input:hover {
+    box-shadow: 3px 3px 0px 0px rgba(255, 255, 255, 0.25);
+}
+.neo-input:focus {
+    background-color: #ffffff;
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0px 0px #0f172a;
+    border-color: #0f172a;
+}
+.dark .neo-input:focus {
+    background-color: #1e293b;
+    box-shadow: 4px 4px 0px 0px #ffffff;
+    border-color: #ffffff;
+}
+
+/* Custom Neo-Pop Range Slider Styling */
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    background: #FAF6EE;
+    height: 20px;
+    border-radius: 4px;
+    border: 2px solid #0f172a;
+    outline: none;
+    overflow: hidden;
+    margin: 4px 0;
+    transition: border-color 0.2s;
+}
+.dark input[type="range"] {
+    background: #1e293b;
+    border: 2px solid #ffffff;
+}
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 16px;
+    background: #FEF08A;
+    border-left: 2px solid #0f172a;
+    border-right: 2px solid #0f172a;
+    cursor: pointer;
+    box-shadow: -400px 0 0 392px #C084FC;
+    transition: background-color 0.2s;
+}
+.dark input[type="range"]::-webkit-slider-thumb {
+    background: #FEF08A;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #ffffff;
+    box-shadow: -400px 0 0 392px #A3E635;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+    background: #FB923C;
+}
+.dark input[type="range"]::-webkit-slider-thumb:hover {
+    background: #FB923C;
+}
+
+/* Firefox slider support */
+input[type="range"]::-moz-range-progress {
+    background-color: #C084FC;
+    height: 100%;
+    border-radius: 2px 0 0 2px;
+}
+.dark input[type="range"]::-moz-range-progress {
+    background-color: #A3E635;
+}
+input[type="range"]::-moz-range-thumb {
+    width: 14px;
+    height: 16px;
+    background: #FEF08A;
+    border: none;
+    border-left: 2px solid #0f172a;
+    border-right: 2px solid #0f172a;
+    border-radius: 0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.dark input[type="range"]::-moz-range-thumb {
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #ffffff;
+}
+input[type="range"]::-moz-range-thumb:hover {
+    background: #FB923C;
+}
+
+/* Custom Font Source Toggle Buttons */
+.font-mode-btn {
+    padding: 6px 0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 8px;
+    border: 2px solid #0f172a;
+    background-color: #FAF6EE;
+    color: #64748b;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: translate(0, 0);
+    box-shadow: none;
+    cursor: pointer;
+    text-align: center;
+    width: 100%;
+}
+.dark .font-mode-btn {
+    border-color: #ffffff;
+    background-color: #0b0f19;
+    color: #94a3b8;
+}
+.font-mode-btn:hover {
+    color: #0f172a;
+    background-color: #f1ebd9;
+}
+.dark .font-mode-btn:hover {
+    color: #ffffff;
+    background-color: #1e293b;
+}
+.font-mode-btn.active {
+    background-color: #A3E635;
+    color: #0f172a;
+    border-color: #0f172a;
+    box-shadow: 2px 2px 0px 0px #0f172a;
+    transform: translate(-1px, -1px);
+}
+.dark .font-mode-btn.active {
+    background-color: #C084FC;
+    color: #ffffff;
+    border-color: #ffffff;
+    box-shadow: 2px 2px 0px 0px #ffffff;
+}
+
+/* Color picker customization */
+input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+input[type="color"]::-webkit-color-swatch {
+    border: none;
+}
+
+/* Toast animation */
+@keyframes toastBounce {
+    0% { transform: scale(0.9) translate(150%, 0); opacity: 0; }
+    50% { transform: scale(1.05) translate(-10px, 0); opacity: 1; }
+    100% { transform: scale(1) translate(0, 0); opacity: 1; }
+}
+.toast-active {
+    animation: toastBounce 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+/* Blocky Scrollbars */
+::-webkit-scrollbar { 
+    width: 12px; 
+    height: 12px; 
+}
+::-webkit-scrollbar-track { 
+    background: #FAF6EE; 
+    border-left: 2px solid #0f172a; 
+}
+.dark ::-webkit-scrollbar-track { 
+    background: #0B0F19; 
+    border-left: 2px solid #ffffff; 
+}
+::-webkit-scrollbar-thumb { 
+    background: #C084FC; 
+    border: 2px solid #0f172a; 
+    border-radius: 6px;
+}
+.dark ::-webkit-scrollbar-thumb { 
+    background: #A3E635; 
+    border: 2px solid #ffffff; 
+    border-radius: 6px;
+}
